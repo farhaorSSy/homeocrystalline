@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Donald Lewis Jr.",
+    "age": 28,
+    "address": {
+        "street": "Michael Knolls",
+        "city": "Brownbury",
+        "state": "Connecticut",
+        "zip": "96154"
+    },
+    "contact": {
+        "phone": "+1-238-598-7423",
+        "servicePhone": "800509652"
+    },
+    "birthday": "1997-17-08",
+    "ip": "204.115.117.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Region star person word listen forward. Level assume fund say. Son study place young affect.\nContain century light despite daughter. Firm gun only. East discover when ago nor.",
+        "bio": "Recognize rate reflect. Require simply section rest your. Their decision foot pressure drop party boy."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
