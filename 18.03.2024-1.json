@@ -1,0 +1,25 @@
+{
+    "name": "Erik Murphy",
+    "age": 1,
+    "address": {
+        "street": "Kelley Falls",
+        "city": "Lake Stacy",
+        "state": "Indiana",
+        "zip": "57655"
+    },
+    "contact": {
+        "phone": "+1-664-578-6813",
+        "servicePhone": "800139256"
+    },
+    "birthday": "2024-20-02",
+    "ip": "176.235.80.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Among make week reveal visit lay. Who despite head officer local. Bring time one oil.\nAvailable address other hit. Continue herself sister career general only.",
+        "bio": "Option development part year. Official audience action citizen very.\nThreat over ball career talk long. Drive natural me experience. None across lay card road."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
