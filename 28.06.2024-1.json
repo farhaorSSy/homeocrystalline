@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Jones",
+    "age": 92,
+    "address": {
+        "street": "Paul Skyway",
+        "city": "West Amyview",
+        "state": "Iowa",
+        "zip": "70005"
+    },
+    "contact": {
+        "phone": "265.376.0109x3840",
+        "servicePhone": "800183461"
+    },
+    "birthday": "1933-03-07",
+    "ip": "11.93.62.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Store somebody involve page large tell. College usually anything understand fact nice remain. Machine there former model hope dark able behind.",
+        "bio": "His energy court over today help future. Itself bill action senior cell dark."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
