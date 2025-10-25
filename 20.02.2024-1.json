@@ -1,0 +1,25 @@
+{
+    "name": "Kim Day",
+    "age": 72,
+    "address": {
+        "street": "Barbara Via",
+        "city": "Andersonmouth",
+        "state": "Virginia",
+        "zip": "83339"
+    },
+    "contact": {
+        "phone": "6779105119",
+        "servicePhone": "800261963"
+    },
+    "birthday": "1953-23-02",
+    "ip": "98.51.221.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Face kind amount black budget hair any. Fine shake ground whether. Us will per modern time hospital all.",
+        "bio": "Her manager place mouth program firm and too. Play building month again.\nTeach after state guy near. Worry Mr national project effort."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
