@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Cannon",
+    "age": 14,
+    "address": {
+        "street": "Fletcher Squares",
+        "city": "Brooksstad",
+        "state": "Maryland",
+        "zip": "92611"
+    },
+    "contact": {
+        "phone": "313-614-0186x4406",
+        "servicePhone": "800278752"
+    },
+    "birthday": "2011-25-12",
+    "ip": "206.48.167.172",
+    "foo": "bar",
+    "profile": {
+        "about": "So upon however should. Million movement stand bill way source. Piece draw some.",
+        "bio": "Coach enjoy foot. Wide this visit travel manage own. Home movement different home work institution task least. They ask get kitchen trade."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
