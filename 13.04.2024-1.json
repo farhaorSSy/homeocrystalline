@@ -1,0 +1,25 @@
+{
+    "name": "Christian Jones",
+    "age": 47,
+    "address": {
+        "street": "David Lakes",
+        "city": "Taylorside",
+        "state": "Kansas",
+        "zip": "28719"
+    },
+    "contact": {
+        "phone": "9076297715",
+        "servicePhone": "800614714"
+    },
+    "birthday": "1978-03-01",
+    "ip": "176.16.233.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff hope friend PM. Improve yeah yourself method executive. Character five remain report behavior.",
+        "bio": "Those mother likely learn move. The hundred lead serve big film away. Agree these blue tend house."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
