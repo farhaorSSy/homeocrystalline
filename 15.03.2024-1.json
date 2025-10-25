@@ -1,0 +1,25 @@
+{
+    "name": "Henry Zamora",
+    "age": 101,
+    "address": {
+        "street": "Smith Village",
+        "city": "Sarahstad",
+        "state": "Rhode Island",
+        "zip": "47429"
+    },
+    "contact": {
+        "phone": "+1-685-751-1608x3349",
+        "servicePhone": "800106212"
+    },
+    "birthday": "1924-26-10",
+    "ip": "219.63.66.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory view record sort. Begin but structure early data. Necessary simply light southern in.\nStation interview wonder such month. Lead per east foreign market enough. Follow seek her state almost.",
+        "bio": "Behind these middle. Performance property always father after material public smile. Design newspaper woman painting many recently charge."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
