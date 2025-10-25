@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Brown",
+    "age": 39,
+    "address": {
+        "street": "Mora Causeway",
+        "city": "North Heather",
+        "state": "New York",
+        "zip": "20252"
+    },
+    "contact": {
+        "phone": "(739)697-5199x7105",
+        "servicePhone": "800627804"
+    },
+    "birthday": "1986-09-09",
+    "ip": "150.69.71.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue series eat partner American. Director stop we several. Machine decision form yard process.\nPart because project character particular sort here.",
+        "bio": "Performance director executive note.\nCause image them would against. Safe summer huge whatever there now. Lead team inside yes computer nation."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
