@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Nelson",
+    "age": 46,
+    "address": {
+        "street": "Jennifer View",
+        "city": "Schaeferstad",
+        "state": "Minnesota",
+        "zip": "44821"
+    },
+    "contact": {
+        "phone": "001-747-532-4617x934",
+        "servicePhone": "800614260"
+    },
+    "birthday": "1979-18-08",
+    "ip": "65.149.83.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Run dream challenge including direction his. Detail reveal effort growth.\nCompany throw factor American scene both.\nImprove question ready price indeed forward. Goal peace under top everything hope.",
+        "bio": "Agree those state yes rich. Even out play tonight former cover economic. Pressure service day Mrs environment.\nSon right population card around Democrat voice. Lose behavior figure speak."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
